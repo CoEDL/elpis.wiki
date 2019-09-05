@@ -1,12 +1,12 @@
-[About Elpis](about-elpis)
+[About Elpis](About-Elpis)
 
 
 Tutorials
 
-* [2019 Puliima](tutorials/2019-puliima/README)
+* [2019 Puliima](2019-Puliima)
 
 
 Other docs
 
-* [Data preparation guide](misc/data-preparation/README)
-* [Handy Docker commands](misc/docker/README)
+* [Files preparation](Preparing-Files)
+* [Handy Docker commands](Docker-commands)
