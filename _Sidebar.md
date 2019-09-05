@@ -8,5 +8,5 @@ Tutorials
 
 Other docs
 
-* [Files preparation](Preparing-Files)
+* [File preparation](Preparing-Files)
 * [Handy Docker commands](Docker-commands)
