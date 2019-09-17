@@ -47,8 +47,10 @@ docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpi
 3.4. Install requirements (should only need to do one of these?)
 
 ```
-python3 setup.py install
-pip3 install -r requirements.txt
+sudo pip3 install virtualenv
+virtualenv venv
+source venv/bin/activate
+python setup.py install
 ```
 
 3.5. In the container, start the server
