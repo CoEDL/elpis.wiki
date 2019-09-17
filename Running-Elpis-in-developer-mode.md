@@ -72,7 +72,7 @@ After making changes to the GUI, `cra-build-watch` will rebuild the app files, b
 docker exec -it $(docker ps -q) bash
 ```
 
-5.2. Starting Elpis normallu, without sharing volumes
+5.2. Starting Elpis normally, without sharing volumes
 
 ```
 docker run --rm -it -p 5000:5000/tcp coedl/elpis:puliima
