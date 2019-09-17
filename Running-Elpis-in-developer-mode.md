@@ -105,7 +105,7 @@ flask run --host=0.0.0.0
 After booting the server, in dev mode, we need to manually connect to the server front-end in the browser:
 
 ```
-url: http://localhost:5000 
+*url:* http://localhost:5000 
 ```
 
 
