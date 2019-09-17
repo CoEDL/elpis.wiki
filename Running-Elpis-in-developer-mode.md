@@ -11,14 +11,14 @@ cd ~/sandbox
 
 ***Use two terminal windows - For Elpis & Epis-GUI directories respectively.***
 
-###2.1. Terminal-1: Install Elpis and its requirements. Navigate to *elpis* as **pwd**
+### 2.1. Terminal-1: Install Elpis and its requirements. Navigate to *elpis* as **pwd**
 
 ```
 git clone https://github.com/CoEDL/elpis.git
 cd elpis
 ```
 
-###2.2. In the second, download the Elpis GUI code. Navigate to *elpis-gui* as **pwd**
+### 2.2. In the second, download the Elpis GUI code. Navigate to *elpis-gui* as **pwd**
 
 ```
 git clone https://github.com/CoEDL/elpis-gui.git
@@ -32,7 +32,7 @@ npm run watch
 ```
 
 
-###2.3 Launch the Docker container, which will encase the *elpis_gui* directory into the *elpis* as the home directory.
+### 2.3 Launch the Docker container, which will encase the *elpis_gui* directory into the *elpis* as the home directory.
 
 To run Elpis while working on local code (so you can use an IDE), we share both the local Elpis and GUI directories into the docker container.
 
@@ -51,7 +51,7 @@ docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpi
 ````
 
 
-###2.4. Activate Virtual Env (required by the *elpis* package) in the elpis terminal.
+### 2.4. Activate Virtual Env (required by the *elpis* package) in the elpis terminal.
 
 ```
        apt-get install python3-venv
@@ -66,7 +66,7 @@ OR
 ```
 
 
-###2.5. Install requirements
+### 2.5. Install requirements
 
 ```
 sudo pip3 install virtualenv
@@ -76,7 +76,7 @@ python setup.py install
 ```
 
 
-###2.6. Check versions of the support software & packages required within the **venv**
+### 2.6. Check versions of the support software & packages required within the **venv**
 
 ```
 python --version
@@ -87,7 +87,7 @@ flask --version
 ## 3. Run the Server
 
 
-###3.1. In the container (elpis terminal), start the server
+### 3.1. In the container (elpis terminal), start the server
 
 ```
 flask run --host=0.0.0.0
@@ -98,20 +98,20 @@ After making changes to the GUI, `cra-build-watch` will rebuild the app files, b
 
 ## 4. Re-running
 
-###4.1. To re-run it,  use the `docker run` command in `3.3`, install requirements in `3.4`, then the flask run command in `3.5`.
+### 4.1. To re-run it,  use the `docker run` command in `3.3`, install requirements in `3.4`, then the flask run command in `3.5`.
 
 
 ---
 
 ## 5. Miscellaneous
 
-###5.1. To get another window to the running docker container
+### 5.1. To get another window to the running docker container
 
 ```
 docker exec -it $(docker ps -q) bash
 ```
 
-###5.2. Starting Elpis normally, without sharing volumes
+### 5.2. Starting Elpis normally, without sharing volumes
 
 ```
 docker run --rm -it -p 5000:5000/tcp coedl/elpis:puliima
