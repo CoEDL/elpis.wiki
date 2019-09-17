@@ -44,7 +44,7 @@ npm run watch
 docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpis-gui:/elpis/elpis-gui --entrypoint /bin/bash coedl/elpis:puliima
 ```
 
-3.4. Install requirements (should only need to do one of these?)
+3.4. Install requirements
 
 ```
 sudo pip3 install virtualenv
