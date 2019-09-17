@@ -9,16 +9,16 @@ cd ~/sandbox
 
 ## 2 Clone code from the source 
 
-***Use two terminal windows.***
+***Use two terminal windows - For Elpis & Epis-GUI directories respectively.***
 
-2.1. Use two terminal windows. In one, install Elpis and its requirements.
+2.1. Terminal-1: Install Elpis and its requirements. Navigate to *elpis* as **pwd**
 
 ```
 git clone https://github.com/CoEDL/elpis.git
 cd elpis
 ```
 
-2.2 In the second, download the Elpis GUI code, install the packages required and build it.
+2.2 In the second, download the Elpis GUI code. Navigate to *elpis-gui* as **pwd**
 
 ```
 git clone https://github.com/CoEDL/elpis-gui.git
@@ -26,7 +26,7 @@ cd elpis-gui
 
 ```
 
-2.3 Launch the Docker container, which will encase the *elpis_gui* directory into the *elpis* home directory
+2.3 Launch the Docker container, which will encase the *elpis_gui* directory into the *elpis* as the home directory.
 
 
 ```
@@ -34,11 +34,37 @@ docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpi
 ````
 
 
+2.4 Activate Virtual Env (as required by the *elpis* package)
 
+```
+       apt-get install python3-venv
+       python3 -m venv venv
+       source venv/bin/activate
+```
+
+```
+       pip3 install virtualenv
+       virtualenv venv
+       source venv/bin/activate
+```
+
+Note: for root users, prefix the 1st instruction with **sudo**.
+
+
+
+2.5 Install the packages required and build it.
+```
 npm install
 npm run watch
 ```
 
+2.6 Check versions of the support software & packages required within the **venv**
+
+```
+python --version
+
+flask --version
+```
 
 ## 3 Run 
 
