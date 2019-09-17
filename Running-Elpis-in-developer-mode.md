@@ -18,7 +18,7 @@ git clone https://github.com/CoEDL/elpis.git
 cd elpis
 ```
 
-### 2.2. In the second, download the Elpis GUI code. Navigate to *elpis-gui* as **pwd**
+### 2.2. Terminal-2: Install Elpis-GUI and its requirements. Navigate to *elpis-gui* as **pwd**
 
 ```
 git clone https://github.com/CoEDL/elpis-gui.git
