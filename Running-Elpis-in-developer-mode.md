@@ -40,7 +40,7 @@ docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpi
        python3 -m venv venv
        source venv/bin/activate
 ```
-
+OR
 ```
        pip3 install virtualenv
        virtualenv venv
