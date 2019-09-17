@@ -1,0 +1,80 @@
+Requires Python3 to install Elpis Python packages.
+
+## 1 Create somewhere to hold the repos
+
+```
+mkdir ~/sandbox
+cd ~/sandbox
+```
+
+## 2 Clone code
+
+2.1. Use two terminal windows. In one, install Elpis and its requirements.
+
+```
+git clone https://github.com/CoEDL/elpis.git
+cd elpis
+python3 setup.py install
+pip3 install -r requirements.txt
+```
+
+2.2 Download the Elpis GUI code, install the packages required and build it.
+
+```
+git clone https://github.com/CoEDL/elpis-gui.git
+cd elpis-gui
+npm install
+npm run watch
+```
+
+
+## 3 Run docker, share both volumes into /elpis
+
+3.1. Your local dir structure must look like this. If your paths are different, update the paths in the docker command in `3.2`.
+
+```
+~/sandbox/
+    elpis/
+    elpis-gui/
+```
+
+3.2. Run docker image and share volumes in (use `5000:5000` to access at `localhost:5000` or use `80:5000` to access the site at `localhost`). Adjust the docker image version to suit your needs. 
+
+```
+docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpis-gui:/elpis/elpis-gui --entrypoint /bin/bash coedl/elpis:puliima
+```
+
+3.3. In the container, start the server
+
+```
+flask run --host=0.0.0.0
+```
+
+
+After making changes to the GUI, `cra-build-watch` will rebuild the app files, but you still need to reload the browser.
+
+
+## 4 Re-running
+
+4.1. You only need to do the python and npm install stages once. For re-running,  use the `docker run` command in `3.2`, then the flask run comman in `3.3`.
+
+
+
+---
+
+# 5 Miscellaneous
+
+5.1. To get another window to the running docker container
+
+```
+docker exec -it $(docker ps -q) bash
+```
+
+5.2. Starting Elpis normallu, without sharing volumes
+
+```
+docker run --rm -it -p 5000:5000/tcp coedl/elpis:puliima
+```
+
+
+
