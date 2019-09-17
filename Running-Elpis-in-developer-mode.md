@@ -14,8 +14,6 @@ cd ~/sandbox
 ```
 git clone https://github.com/CoEDL/elpis.git
 cd elpis
-python3 setup.py install
-pip3 install -r requirements.txt
 ```
 
 2.2 In the second, download the Elpis GUI code, install the packages required and build it.
@@ -46,7 +44,14 @@ npm run watch
 docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpis-gui:/elpis/elpis-gui --entrypoint /bin/bash coedl/elpis:puliima
 ```
 
-3.4. In the container, start the server
+3.4. Install requirements (should only need to do one of these?)
+
+```
+python3 setup.py install
+pip3 install -r requirements.txt
+```
+
+3.5. In the container, start the server
 
 ```
 flask run --host=0.0.0.0
@@ -58,7 +63,7 @@ After making changes to the GUI, `cra-build-watch` will rebuild the app files, b
 
 ## 4 Re-running
 
-4.1. You only need to do the python and npm install stages once. For re-running,  use the `docker run` command in `3.3`, then the flask run comman in `3.4`.
+4.1. To re-run it,  use the `docker run` command in `3.3`, install requirements in `3.4`, then the flask run command in `3.5`.
 
 
 
