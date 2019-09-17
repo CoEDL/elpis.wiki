@@ -31,10 +31,18 @@ npm install
 npm run watch
 ```
 
+The **elpis-gui** termninal will now remain locked in webpack watch for the rest of the session.
 
-### 2.3 Launch the Docker container, which will encase the *elpis_gui* directory into the *elpis* as the home directory.
+After making changes to the GUI, `cra-build-watch` will rebuild the app files, but you still need to reload the browser.
+
+Note: The rest of the instructions will go into the *elpis terminal*
+
+
+### 2.3 Launch the Docker container
 
 To run Elpis while working on local code (so you can use an IDE), we share both the local Elpis and GUI directories into the docker container.
+
+Command 2.3.1 will encase the *elpis_gui* directory into *elpis*, which will now be the home directory.
 
 Your local dir structure must look like this. If your paths are different, update the paths in the docker command in `2.3.1.`.
 
@@ -47,7 +55,8 @@ Your local dir structure must look like this. If your paths are different, updat
 This command will start the docker image and share volumes in (use `5000:5000` to access at `localhost:5000` or use `80:5000` to access the site at `localhost`). Adjust the docker image version to suit your needs. Run this command in the terminal window that isn't doing the `npm run watch` command (elpis terminal).
 
 ```
-2.3.1. 
+2.3.1.
+
 docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpis-gui:/elpis/elpis-gui --entrypoint /bin/bash coedl/elpis:puliima
 ````
 
@@ -67,17 +76,16 @@ OR
 ```
 
 
-### 2.5. Install requirements
+### 2.5. Install prerequisites 
+
+The package and dependency requirements are listed in ~/elpis/requirements.txt. The script to install:
 
 ```
-sudo pip3 install virtualenv
-virtualenv venv
-source venv/bin/activate
 python setup.py install
 ```
 
 
-### 2.6. Check versions of the support software & packages required within the **venv**
+### 2.6. Validate versions of the support software & packages required within the **venv**
 
 ```
 python --version
@@ -94,12 +102,18 @@ flask --version
 flask run --host=0.0.0.0
 ```
 
-After making changes to the GUI, `cra-build-watch` will rebuild the app files, but you still need to reload the browser.
+After booting the server, in dev mode, we need to manually connect to the server front-end in the browser:
+
+```
+url: http://localhost:5000 
+```
 
 
 ## 4. Re-running
 
-### 4.1. To re-run it,  use the `docker run` command in `3.3`, install requirements in `3.4`, then the flask run command in `3.5`.
+### 4.1. To re-run it
+
+Use the `docker run` command in `3.3`, install requirements in `3.4`, then the flask run command in `3.5`.
 
 
 ---
@@ -118,4 +132,6 @@ docker exec -it $(docker ps -q) bash
 docker run --rm -it -p 5000:5000/tcp coedl/elpis:puliima
 ```
 
+### Resetting the server GUI
 
+Click on the top-left
