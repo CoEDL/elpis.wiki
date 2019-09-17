@@ -1,13 +1,15 @@
 Requires Python3 to install Elpis Python packages.
 
-## 1 Create somewhere to hold the repos
+## 1 Create an experiment folder to hold the repos
 
 ```
 mkdir ~/sandbox
 cd ~/sandbox
 ```
 
-## 2 Clone code
+## 2 Clone code from the source 
+
+***Use two terminal windows.***
 
 2.1. Use two terminal windows. In one, install Elpis and its requirements.
 
@@ -21,6 +23,18 @@ cd elpis
 ```
 git clone https://github.com/CoEDL/elpis-gui.git
 cd elpis-gui
+
+```
+
+2.3 Launch the Docker container, which will encase the *elpis_gui* directory into the *elpis* home directory
+
+
+```
+docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpis-gui:/elpis/elpis-gui --entrypoint /bin/bash coedl/elpis:puliima
+````
+
+
+
 npm install
 npm run watch
 ```
