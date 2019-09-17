@@ -133,7 +133,7 @@ docker exec -it $(docker ps -q) bash
 docker run --rm -it -p 5000:5000/tcp coedl/elpis:puliima
 ```
 
-### Resetting the server GUI
+### 5.3. Resetting the server GUI
 
 Click on the *ELPIS* logo located on the top-left corner of the GUI; which takes us to the home page.
 Click the **reset** Button.
