@@ -18,7 +18,7 @@ python3 setup.py install
 pip3 install -r requirements.txt
 ```
 
-2.2 Download the Elpis GUI code, install the packages required and build it.
+2.2 In the second, download the Elpis GUI code, install the packages required and build it.
 
 ```
 git clone https://github.com/CoEDL/elpis-gui.git
