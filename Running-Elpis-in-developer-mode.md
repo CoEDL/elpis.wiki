@@ -23,7 +23,6 @@ cd elpis
 ```
 git clone https://github.com/CoEDL/elpis-gui.git
 cd elpis-gui
-
 ```
 
 2.3 Launch the Docker container, which will encase the *elpis_gui* directory into the *elpis* as the home directory.
