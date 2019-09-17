@@ -143,7 +143,7 @@ If you need to reset after training and start over, navigate to:
 ```
 ~/elpis/state
 ```
-and delete teh state folder prior to resetting the server via GUI.
+and delete the state folder prior to resetting the server via GUI.
 
 
 
