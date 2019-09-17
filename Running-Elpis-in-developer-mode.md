@@ -135,4 +135,16 @@ docker run --rm -it -p 5000:5000/tcp coedl/elpis:puliima
 
 ### Resetting the server GUI
 
-Click on the top-left
+Click on the top-left corner of the GUI; the *ELPIS* logo, which takes us to the home page.
+Click the **reset** Button.
+
+Also, 
+If you need to reset after training and start over, navigate to:
+```
+~/elpis/state
+```
+and delete teh state folder prior to resetting the server via GUI.
+
+
+
+
