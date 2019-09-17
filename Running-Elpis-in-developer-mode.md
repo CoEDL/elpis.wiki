@@ -40,7 +40,7 @@ npm run watch
     elpis-gui/
 ```
 
-3.3. Run docker image and share volumes in (use `5000:5000` to access at `localhost:5000` or use `80:5000` to access the site at `localhost`). Adjust the docker image version to suit your needs. 
+3.3. This command will start the docker image and share volumes in (use `5000:5000` to access at `localhost:5000` or use `80:5000` to access the site at `localhost`). Adjust the docker image version to suit your needs. Run this command in the terminal window that isn't doing the `npm run watch` command.
 
 ```
 docker run --rm -it -p 5000:5000/tcp -v ~/sandbox/elpis:/elpis -v ~/sandbox/elpis-gui:/elpis/elpis-gui --entrypoint /bin/bash coedl/elpis:puliima
@@ -77,6 +77,5 @@ docker exec -it $(docker ps -q) bash
 ```
 docker run --rm -it -p 5000:5000/tcp coedl/elpis:puliima
 ```
-
 
 
