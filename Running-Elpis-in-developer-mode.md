@@ -135,7 +135,7 @@ docker run --rm -it -p 5000:5000/tcp coedl/elpis:puliima
 
 ### Resetting the server GUI
 
-Click on the top-left corner of the GUI; the *ELPIS* logo, which takes us to the home page.
+Click on the *ELPIS* logo located on the top-left corner of the GUI; which takes us to the home page.
 Click the **reset** Button.
 
 Also, 
