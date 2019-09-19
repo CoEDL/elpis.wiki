@@ -49,12 +49,13 @@ Start with downloading some files to use during the workshop. [Download the Abui
 ![Welcome](assets/2019-interspeech/10-welcome.png)
 
 
+On the Elpis welcome page, click on *making a new group of recordings* to go to the *New group of recordings* page.
+
 ---
 
 
 # About the steps
 
-On the Elpis welcome page, click on *making a new group of recordings* to go to the *New group of recordings* page.
 
 ![New files](assets/2019-interspeech/20-new-data.png)
 
@@ -73,7 +74,7 @@ The **Pronunciation Dictionary** is where the system works out how the text word
 
 **New transcriptions** is the place we go to use an existing training session to obtain a first-pass transcription on new audio.
 
-
+---
 
 # Recordings
 
