@@ -11,7 +11,6 @@ Then, using the trained system we can get a new transcription on un-transcribed 
 
 ---
 
-
 - [Setup](#setup)
   * [Get some training files](#get-some-training-files)
   * [Start Elpis](#start-elpis)
@@ -30,12 +29,13 @@ Then, using the trained system we can get a new transcription on un-transcribed 
 
 ---
 
-
 # Setup
+
 
 ## Get some training files
 
 Start with downloading some files to use during the workshop. [Download the Abui files here.](https://elpis.net.au/abui.zip) After the zip file has downloaded, unzip it to create a folder somewhere handy (for example, the Desktop).
+
 
 ## Start Elpis
 
@@ -51,13 +51,11 @@ Start with downloading some files to use during the workshop. [Download the Abui
 
 On the Elpis welcome page, click on *making a new group of recordings* to go to the *New group of recordings* page.
 
+
 ---
 
 
 # About the steps
-
-
-![New files](assets/2019-interspeech/20-new-data.png)
 
 There are four main steps in Elpis, with sub-steps in each.
 
@@ -74,11 +72,15 @@ The **Pronunciation Dictionary** is where the system works out how the text word
 
 **New transcriptions** is the place we go to use an existing training session to obtain a first-pass transcription on new audio.
 
+
 ---
+
 
 # Recordings
 
 We can do multiple sessions with Elpis. To keep track of which group of files we are using, give them a name here. For example, if you are using the Abui sample recordings, you could name this "Abui Recordings". Then click Next
+
+![New files](assets/2019-interspeech/20-new-data.png)
 
 
 ## Add files
@@ -87,8 +89,6 @@ On the *Add files* page, click inside the dotted area and go to where you downlo
 
 ![Add files](assets/2019-interspeech/30-add-files.png)
 
-Click Next
-
 
 ## Prepare
 
@@ -96,9 +96,9 @@ On the *Prepare* page we can see how Elpis has read your transcription files.
 
 ![Prepare files](assets/2019-interspeech/40-prepare.png)
 
-Click Next
 
 ---
+
 
 # Pronunciation Dictionary
 
@@ -129,8 +129,6 @@ r r
 Upload the letter to sound rules `letter_to_sound.txt` from the Abui folder. Elpis will use this to build a pronunciation dictionary for the transcriptions you provided earlier.
 
 ![Letter to sound](assets/2019-interspeech/60-l2s.png)
-
-Click Next
 
 
 ## Pronunciation
@@ -164,7 +162,6 @@ Now our training files have been prepared, we can start a new training session. 
 
 
 ## Settings
-
 
 Here you can adjust settings which affect the tool's performance. A unigram (1) value will train the model on each word. A trigram (3) value with train the model by words with their neighbours.
 
@@ -200,7 +197,6 @@ The results are:
 
 ----
 
-
 # Making a new transcription
 
 Now the training has been done, on the **New Transcriptions** step, we can **Choose a file**. Upload the `audio.wav` file in the Abui untranscribed folder. Then decide whether you want the transcription in text format or an Elan file with the words aligned. When you click a format button, the transcribing starts.
@@ -222,9 +218,7 @@ Listen in Elan.
 ![Elan](assets/2019-interspeech/150-elan.png)
 
 
-
 ---
-
 
 # More information about training files
 
