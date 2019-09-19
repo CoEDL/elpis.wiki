@@ -75,7 +75,7 @@ The **Pronunciation Dictionary** is where the system works out how the text word
 
 
 
-## Recordings
+# Recordings
 
 We can do multiple sessions with Elpis. To keep track of which group of files we are using, give them a name here. For example, if you are using the Abui sample recordings, you could name this "Abui Recordings". Then click Next
 
@@ -108,10 +108,6 @@ Like the recordings step, give this step a name. For example "Abui PD"
 
 ## Letter to sound rules
 
-Upload the letter to sound rules `letter_to_sound.txt` from the Abui folder. Elpis will use this to build a pronunciation dictionary for the transcriptions you provided earlier.
-
-![Letter to sound](assets/2019-interspeech/60-l2s.png)
-
 The **letter to sound** file is a text file of rules mapping your orthography into phonemic transcription. It will be used to build a pronunciation dictionary.
 
 It is formatted in two columns, space separated. Left column is all the characters in your corpus. The right column is a symbol representing the sound. You can use IPA or SAMPA for the right column. Comments can be written in the file with a `#` starting the comment line. For example,
@@ -127,6 +123,11 @@ n n
 ng ŋ
 r r
 ```
+
+
+Upload the letter to sound rules `letter_to_sound.txt` from the Abui folder. Elpis will use this to build a pronunciation dictionary for the transcriptions you provided earlier.
+
+![Letter to sound](assets/2019-interspeech/60-l2s.png)
 
 Click Next
 
