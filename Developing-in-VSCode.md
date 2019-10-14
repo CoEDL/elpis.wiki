@@ -6,9 +6,9 @@ In the past, developers mounted volumes, exposed ports and ran commands in termi
 
 This tutorial aims to bring about the best possible development experience by setting up the VSCode editor to enable:
 * Python linting
-* degbugging with breakpoints and variable watching
-* intelliSense
-* unit testing
+* Debugging with breakpoints and variable watching
+* IntelliSense
+* Unit testing
 * Simple terminal access to the Docker container
 
 This works by using VSCode extensions that install another layer on-top of the Elpis image that runs a VSCode server that allows the editor access to the Python runtime and seamless access to the container.
@@ -37,7 +37,7 @@ Open VSCode, then open the Extentions pannel on the left side bar. In the search
 
 ## 3. Add `devcontainer.json`
 
-In the root Elpis project directory, create a folder called `.devcontiner`. In `.devcontiner` create a file called `devcontainer.json` that contains:
+In the root Elpis project directory, create a folder called `.devcontainer`. In `.devcontainer` create a file called `devcontainer.json` that contains:
 ```json
 {
 	"name": "Elpis Dev Container",
