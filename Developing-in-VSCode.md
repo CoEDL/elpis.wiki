@@ -37,7 +37,8 @@ Open VSCode, then open the Extentions pannel on the left side bar. In the search
 
 ## 3. Add `devcontainer.json`
 
-In the root Elpis project directory, create a folder called `.devcontainer`. In `.devcontainer` create a file called `devcontainer.json` that contains:
+In the root Elpis project directory, create a folder called `.devcontainer`. In `.devcontainer` create a file called `devcontainer.json`, which specifies how the VSCode editor will connect to the Docker container. The file contents are:
+
 ```json
 {
 	"name": "Elpis Dev Container",
@@ -74,7 +75,7 @@ In the root Elpis project directory, create a folder called `.devcontainer`. In 
 }
 ```
 
-Change `/path/to/...` with the values to the correct paths to the recordings directory (should contain `transcribed`, `untranscribed` and a few other files) and the elpis-gui directory. This JSON file specifies how the VSCode editor will connect to the Docker container.
+Change `/path/to/...` with the values to the correct paths to the recordings directory (should contain `transcribed`, `untranscribed` and a few other files) and the elpis-gui directory. The paths must be absolute, not relative, e.g. `/Users/username/Desktop/abui-recordings`. 
 
 Note that the Elpis directory is `/workspaces/elpis/`. This is because VSCode server need to mounts the project in a known location.
 
