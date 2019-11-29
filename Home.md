@@ -1,12 +1,8 @@
 Elpis is a speech recognition toolkit.
 
-
-## Tutorials
-
-* [ELPIS demo at Interspeech Graz 2019](2019-Interspeech)
-
-* [ELPIS transcription workshop at Puliima languages and technology conference, Darwin 19th and 20th August 2019](2019-Puliima)
-
+Workshop notes for using the:
+* [current online version](Elpis-workshop-online)
+* [non-internet version using Docker](Elpis-workshop-Docker)
 
 ## Other docs
 
