@@ -1,15 +1,15 @@
-ASR systems train on pre-transcribed speech data, building a statistical model of speech, which can then be applied to untranscribed speech. It is important to recognise that the type of speech that the system trains on will determine the type of speech that the trained model can be used on. For example if you train a system with speech of a person counting numbers, that model will be great for automatically transcribing more speech of that person counting, but wouldn’t be practical for transcribing a different person telling stories.
+Speech recognition systems train on pre-transcribed speech data, building a statistical model of speech, which can then be applied to untranscribed speech. It is important to recognise that the type of speech that the system trains on will determine the type of speech that the trained model can be used on. For example if you train a system with speech of a person counting numbers, that model will be great for automatically transcribing more speech of that person counting, but wouldn’t be practical for transcribing a different person telling stories.
 
-Select a collection of data for which you have the most orthographically-transcribed, high-quality speech recordings. The system will learn from these to build a model for the language. The more training data and the higher the quality (no background noise, good quality microphones) the better. If you are able to bring at least an hours worth will be good, though more will give the system greater amounts of material from which to learn. If you don’t have data, fear not, we will provide some.
+Select a collection of data for which you have the most orthographically-transcribed, high-quality speech recordings. The system will learn from these to build a model for the language.
 
 
 ## Preparing your existing transcriptions
 
-Choose a set of data from your corpus. For maximum success in the workshop, use orthographically-transcribed content from a single speaker, preferably with more than an hour of transcription. Select data from a common recording activity, e.g. short sentences, or stories. The scripts we are using are written to work with ELAN (.eaf), Praat (.TextGrid), or Transcriber (.trs) files. Let us know if you have other transcription forms, as we may be able to write an import script for your data.
+Choose a set of data from your corpus. For maximum success in the workshop, use orthographically-transcribed content from a single speaker. Select data from a common recording activity, e.g. short sentences, or stories. The current version of Elpis uses Elan files. Let us know if you have other transcription file formats, as we are currently working on adding other transcription formats.
 
-Duplicate your data set so that you don’t affect your data by preparing for this workshop, as some of the workshop steps are destructive.
+Duplicate your data set so that you don’t affect your original data by preparing for this workshop, as some of the workshop steps are destructive.
 
-For Elan data, the scripts will look for training transcripts on a tier name *Phrase*. We will be changing soon to use the top-most tier.. stay tuned for more details.
+Identify which Elan tier the transcriptions are on that you want the system to learn, and ensure that this “target” tier is named consistently across all the files in this corpus. 
 
 ![](assets/preparing-files/elan-phrase-tier.png)
 
@@ -26,11 +26,11 @@ For Elan data, the scripts will look for training transcripts on a tier name *Ph
 
 ## Formats
 
-As well as cleaning the transcription, ensure the audio is in a standard format. Our scripts anticipate 44.1KHz 16bit mono audio. If needed, you can convert audio to this format using Switch (OSX) or Audacity.
+As well as cleaning the transcription, ensure the audio is in a WAVE format.
 
 Audio filenames should match the transcript filenames, bearing in mind that any commas, spaces, pipes, etc. in the filenames will cause problems. Rename your filenames to only use alphanumeric with underscores or dashes.
 
-Use noise reduction techniques to clean the audio signal.
+Use noise reduction techniques to clean the audio signal if needed.
 
 You should now have a collection of cleaned transcriptions and audio in the right format.
 
