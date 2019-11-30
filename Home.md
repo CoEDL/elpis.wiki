@@ -1,7 +1,7 @@
 Elpis is a speech recognition toolkit.
 
-Workshop notes for using the:
-* [current online version at CoEDL Summer School](Elpis-workshop-online)
+Workshop notes for:
+* [CoEDL Summer School, online version](Elpis-workshop-online)
 * [non-internet version using Docker](Elpis-workshop-Docker)
 
 ## Other docs
