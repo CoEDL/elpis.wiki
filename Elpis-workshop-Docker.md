@@ -23,5 +23,5 @@ Download and run the Elpis Docker image by running this command in a terminal
 docker run --rm -p 5000:5000/tcp coedl/elpis:interspeech-19
 ```
 
-When it is running open `http://0.0.0.0:5000` in a browser. From here, the "online workshop" steps are the same.
+When it is running open `http://0.0.0.0:5000` in a browser. From here, the workshop online steps are the same.
 
