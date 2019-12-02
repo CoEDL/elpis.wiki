@@ -134,7 +134,7 @@ Upload the letter to sound rules `letter_to_sound.txt` from the Abui folder. Elp
 
 ## Pronunciation
 
-On the Pronunciation dictionary page we can see how Elpis has used the letter to sound rules to work out how to pronounce the words in our training transcripts. You may need to correct some of them! We are working on how to do this.
+On the Pronunciation page, press the `reset` button to generate a pronunciation dictionary. Elpis uses the letter to sound file we uploaded to make a breakdown of how each word in our training files might be pronounced. You may need to correct some of them.
 
 ![Lexicon](assets/2019-interspeech/70-lexicon.png)
 
