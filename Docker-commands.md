@@ -1,6 +1,8 @@
-List the images that you have.
+The following commands can be executed in the **Terminal** (in Linux or MAC systems) or in the **Command Prompt** (in Windows systems), for managing Docker containers.
+
+1. List the images that you have.
 ```
-[ docker images ]
+docker images
 ```
 
 Remove images.
