@@ -2,28 +2,28 @@ The following commands can be executed in the **Terminal** (in Linux or MAC syst
 
 1. List the images that you have.
 ```
-docker images
+# docker images
 ```
 
-Remove images.
+2. Remove images.
 ```
-docker image prune -a
+# docker image prune -a
 ```
-
-Verify that the images have been removed by doing `docker images` again.
+Verify that the images have been removed by running `docker images` again.
 
 
 If the images are still there, you may need to remove stopped containers first, then re-run image prune.
 ```
-docker container prune
+# docker container prune
 ```
 
-Save an image to USB.
+3. Save an image to USB. This command enables compressing the docker image as a tar file and saving it.
 ```
-docker save alpine > alpine.tar
+# docker save alpine > /path_to_the_usb_location/alpine.tar
 ```
 
-Load a docker image from disk. First cd to where the image file is, then...
+4. Load a docker image from disk, after *cd* to where the image file is located
 ```
+cd /path_to_the_usb_location/alpine.tar
 docker load -input alpine.tar
 ```
