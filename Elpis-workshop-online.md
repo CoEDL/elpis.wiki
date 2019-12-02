@@ -2,8 +2,8 @@
 
 The speech recognition process (also called speech to text) broadly involves steps of:
 
-- Making pronunciation rules for your language
 - Organising files that will be used to train the system
+- Making pronunciation rules for your language
 - Acoustic, pronunciation and language training
 
 Then, using the trained system we can get a new transcription on un-transcribed recordings.
