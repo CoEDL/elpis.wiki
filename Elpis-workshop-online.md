@@ -1,6 +1,6 @@
 # Overview
 
-The speech recognition (also called Speech to Text) process broadly involves steps of:
+The speech recognition process (also called speech to text) broadly involves steps of:
 
 - Making pronunciation rules for your language
 - Organising files that will be used to train the system
