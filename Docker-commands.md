@@ -1,6 +1,6 @@
 List the images that you have.
 ```
-docker images
+[ docker images ]
 ```
 
 Remove images.
