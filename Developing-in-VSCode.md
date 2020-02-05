@@ -1,6 +1,6 @@
 # Developing in VSCode
 
-Developing Elpis can be difficult at times as it reliance on Kaldi and the need to run the software in a Docker container. This Docker container enables anyone to run Elpis but it also adds a barrier to quality development experience as the python runtime and the code base are all on the container and not easily accessible on the local OS.
+Developing Elpis can be difficult at times as it relies on the Kaldi speech recognition toolkit and the need to run the software in a Docker container. This Docker container enables anyone to run Elpis but it also adds a barrier to quality development experience as the python runtime and the code base are all on the container and not easily accessible on the local OS.
 
 In the past, developers mounted volumes, exposed ports and ran commands in terminals connected to the docker image. With Elpis changing frequently, all these commands change as well and it is easy to lose track.
 
