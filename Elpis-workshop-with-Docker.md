@@ -23,12 +23,12 @@ Download and run the Elpis Docker image by pasting this command in a terminal an
 docker run --rm -p 5000:5000/tcp coedl/elpis:online
 ```
 
-![Docker run](assets/elpis-workshop-with-docker/command-1.png)
+![Docker run](assets/elpis-workshop-with-docker/command-1-online.png)
 
 
 When you see a message about the server running, open `http://0.0.0.0:5000` in a browser.
 
-![Docker run](assets/elpis-workshop-with-docker/command-2.png)
+![Docker run](assets/elpis-workshop-with-docker/command-2-online.png)
 
 
 You should see the Elpis interface.
