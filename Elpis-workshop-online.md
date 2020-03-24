@@ -88,6 +88,8 @@ We can do multiple sessions with Elpis. To keep track of which group of files we
 
 On the *Add files* page, click inside the dotted area and go to where you downloaded the Abui files. Open the `transcribed` folder, select all the *wav* and *eaf* files and add them.
 
+You can add additional words by uploading a wordlist in a plain text file named `additional_word_list.txt`, or a text corpus named `corpus.txt`. These are optional files. Words in either of these uploaded files will extend the pronunciation lexicon. Content in corpus.txt will also be used by the language model.
+
 ![Add files](assets/2019-interspeech/30-add-files.png)
 
 
