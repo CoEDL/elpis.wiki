@@ -20,7 +20,7 @@ For Windows, open the search field in your taskbar, type  `command` or `cmd` int
 Download and run the Elpis Docker image by pasting this command in a terminal and pressing `Return` (or `Enter`).
 
 ```
-docker run --rm -p 5000:5000/tcp coedl/elpis:online
+docker run --rm -p 5000:5000/tcp coedl/elpis:latest
 ```
 
 ![Docker run](assets/elpis-workshop-with-docker/command-1-online.png)
