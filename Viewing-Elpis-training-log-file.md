@@ -1,6 +1,6 @@
 During the training stage a log file is written to /elpis/state/tmp_log.txt. Note that this file isn't created as soon as the Start Training button is clicked, there is a slight delay while some data prep is done. To view this file:
 
-Run Elpis.
+Run Elpis if it isn't already going.
 
 ```
 docker run --rm -p 5000:5000/tcp coedl/elpis:latest
