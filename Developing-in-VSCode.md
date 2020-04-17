@@ -133,9 +133,43 @@ Now press `F5` (or the play button) and see the server run. Try using breakpoint
 
 ## 5.4 Terminal
 
-Notice that when you press `ctrl-\`` the terminal that opens is in the container.
+Notice that when you press ctrl-` the terminal that opens is in the container.
 
-## 6. End
+## 6. Elpis-GUI
+
+If you wish to develop the front end code along with the server, you can add an additional mount and override the `/elpis-gui` directory. Notice the second mount in the following code and replace `/path/to/elpis-gui` with the path to the `elpis-gui` git repository.
+
+```json
+{
+    "name": "Elpis Dev Container (in progress)",
+    "image": "coedl/elpis:latest",
+    "workspaceFolder": "/elpis",
+    "mounts": [
+        "type=bind,source=${localWorkspaceFolder},target=/elpis",
+        "type=bind,source=/path/to/elpis-gui,target=/elpis-gui"
+    ],
+    
+	"settings": { 
+		"terminal.integrated.shell.linux": "/bin/zsh",
+		"python.pythonPath": "/venv/bin/python",
+		"python.linting.pylintEnabled": true,
+		"python.linting.pylintPath": "/venv/bin/pylint",
+		"python.linting.enabled": true
+	},
+
+	"extensions": [
+		"ms-python.python"
+	]
+}
+```
+
+## 7. Troubleshooting
+
+If there are any problems with repositories being out of sync, the best thing to do is rebuild the dev docker container from within VSCode. To do this, click the *Dev Container* option in the bottom left corner of VSCode or use the command pallet (cmd-shift-p) to find the `Remote-Containers: Rebuild container` and select it. This option will pull the newest elpis docker image.
+
+If there are further issues, check the `Dev Container` terminal (normally number 2.) (ctrl-`) for any errors that might have occurred while building the image.
+
+## 8. End
 
 Now you have an environment that is well connected within the container and can do all the following:
 
