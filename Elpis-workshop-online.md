@@ -16,6 +16,7 @@ Then, using the trained system we can get a new transcription on un-transcribed 
   * [Start Elpis](#start-elpis)
 - [Recordings](#recordings)
   * [Add files](#add-files)
+  * [Select tiers](#select-tiers)
   * [Prepare](#prepare)
 - [Pronunciation Dictionary](#pronunciation-dictionary)
   * [Letter to sound rules](#letter-to-sound-rules)
@@ -42,12 +43,13 @@ Start with downloading some files to use during the workshop. [Download the Abui
 
 - We will provide a list of servers on the workshop day.
 - Get an address from the list.
+- If you are using Elpis in Docker on your own computer, the address will be `0.0.0.0:5000`
 - Open a new web browser (Chrome or Firefox).
 - Paste the address into the location bar.
 - Press Enter/Return to start Elpis.
 - When Elpis starts it looks like this.
 
-![Welcome](assets/2019-interspeech/10-welcome.png)
+![Welcome](assets/2020-08-21/10-welcome.png)
 
 
 On the Elpis welcome page, click on *making a new group of recordings* to go to the *New group of recordings* page.
@@ -79,35 +81,56 @@ The **Pronunciation Dictionary** is where the system works out how the text word
 
 # Recordings
 
-We can do multiple sessions with Elpis. To keep track of which group of files we are using, give them a name here. For example, if you are using the Abui sample recordings, you could name this "Abui Recordings". Then click Next
+We can do multiple sessions with Elpis. To keep track of which group of files we are using, give them a name here. For example, if you are using the Abui sample recordings, you could name this "Abui Recordings". Then click `Add New`
 
-![New files](assets/2019-interspeech/20-new-data.png)
+![New files](assets/2020-08-21/20-new-data.png)
 
 
 ## Add files
 
 On the *Add files* page, click inside the dotted area and go to where you downloaded the Abui files. Open the `transcribed` folder, select all the *wav* and *eaf* files and add them.
 
-You can add additional words by uploading a wordlist in a plain text file named `additional_word_list.txt`, or a text corpus named `corpus.txt`. These are optional files. Words in either of these uploaded files will extend the pronunciation lexicon. Content in corpus.txt will also be used by the language model.
+You can add additional words by uploading a wordlist in a plain text file named `additional_word_list.txt`, or a text corpus (with sentences) named `corpus.txt`. These are optional files. Words in either of these uploaded files will extend the pronunciation lexicon. Content in corpus.txt will also be used by the language model.
 
-![Add files](assets/2019-interspeech/30-add-files.png)
+![Add files](assets/2020-08-21/30-add-files.png)
+
+
+## Select tiers
+
+Elan files can have multiple tiers for transcription, glosses, translations, etc. For training, we need to select the tier that contains the transcription text.
+
+Elpis reads the Elan files you uploaded. The tier names and tier types from the files are shown here to choose from, or you can choose a tier by order - the top-most tier in all files would be selected by choosing `0`, the second tier would be selected by choosing `1`.   
+
+Just select one of the Tier options. 
+
+![Add files](assets/2020-08-21/35-add-files-settings.png)
 
 
 ## Prepare
 
-On the *Prepare* page we can see how Elpis has read your transcription files.
+On the *Prepare* page we can see how Elpis has read your transcription files. If you have lots of training text there will be a delay while the text is prepared.
 
-![Prepare files](assets/2019-interspeech/40-prepare.png)
+![Prepare files](assets/2020-08-21/40-prepare.png)
 
 
 ---
 
+# Engine
+
+Elpis is currently in development to support orthographic and phonemic transcriptions. For now, orthographic is the only option, but stay tuned for news about this! 
+
+In this step, choose "Kaldi" as the speech recognition toolkit/engine that Elpis will used. Kaldi is an orthographic speech recognition toolkit. Soon there will be other options here.  
+
+![Prepare files](assets/2020-08-21/45-engine.png)
+
 
 # Pronunciation Dictionary
 
+The Pronunciation dictionary is made so the system knows how words are pronounced. Elpis will make a rough draft for the words in the wordlist, based on a "letter to sound" file which you provide.
+
 Like the recordings step, give this step a name. For example "Abui PD"
 
-![Pronunciation Dictionary](assets/2019-interspeech/50-new-pd.png)
+![Pronunciation Dictionary](assets/2020-08-21/50-new-pd.png)
 
 
 ## Letter to sound rules
@@ -131,14 +154,16 @@ r r
 
 Upload the letter to sound rules `letter_to_sound.txt` from the Abui folder. Elpis will use this to build a pronunciation dictionary for the transcriptions you provided earlier.
 
-![Letter to sound](assets/2019-interspeech/60-l2s.png)
+![Letter to sound](assets/2020-08-21/60-l2s.png)
 
 
 ## Pronunciation
 
-On the Pronunciation page, press the `reset` button to generate a pronunciation dictionary. Elpis uses the letter to sound file we uploaded to make a breakdown of how each word in our training files might be pronounced. You may need to correct some of them.
+Elpis uses the letter to sound file we uploaded to make a breakdown of how each word in our training files might be pronounced. You may need to correct some of them. After making corrections, press `save`. Press `reset` if you want to undo your changes and reset back to the rough draft.
 
-![Lexicon](assets/2019-interspeech/70-lexicon.png)
+If you notice characters in brackets e.g. `(h)`, this indicates that the word includes a letter that is not covered in the letter-to-sound file. To correct this, add a letter to sound line in your letter-to-sound  file for this letter, go back and make a new Pronunciation Dictionary, then upload the letter-to-sound file again. 
+
+![Lexicon](assets/2020-08-21/70-lexicon.png)
 
 > The `!SIL` and `<unk>` lines are used to handle silence and unknown words.
 >
@@ -161,31 +186,31 @@ On the Pronunciation page, press the `reset` button to generate a pronunciation 
 
 Now our training files have been prepared, we can start a new training session. Give it a name then click Next.
 
-![New model](assets/2019-interspeech/75-new-model.png)
+![New model](assets/2020-08-21/75-new-model.png)
 
 
 ## Settings
 
 Here you can adjust settings which affect the tool's performance. A unigram (1) value will train the model on each word. A trigram (3) value with train the model by words with their neighbours.
 
-![Settings](assets/2019-interspeech/80-settings.png)
+![Settings](assets/2020-08-21/80-settings.png)
 
 
 ## Training
 
 Got to the **Training** page to kick off the training process. Press *Start training* to begin.
 
-![Ready](assets/2019-interspeech/90-training.png)
+![Ready](assets/2020-08-21/90-training.png)
 
+During training, we will see progress through the stages. You don't need to know what the terms here mean, they are speech recognition jargon words.
 
-When it has finished, we should see **trained** in the middle of the page.
+![Trained](assets/2020-08-21/100-training-progress.png)
 
-![Trained](assets/2019-interspeech/110-trained.png)
 
 
 ## Results
 
-When training is done, go to the Results page to see the results for this training session. These results tell us how the training went, and help us to understand what happened in the training process. These numbers are **scored** by comparing the words in one of the original transcriptions against the computer's version.
+When training is complete, go to the Results page to see the results for this training session. These results tell us how the training went, and help us to understand what happened in the training process. These numbers are **scored** by comparing the words in one of the original transcriptions against the computer's version.
 
 The results are:
 
@@ -195,30 +220,29 @@ The results are:
 - DEL - words that were deleted (missed)
 - SUB - words that have been substituted (mistaken)
 
-![Results](assets/2019-interspeech/120-results.png)
+![Results](assets/2020-08-21/120-results.png)
 
 
 ----
 
 # Making a new transcription
 
-Now the training has been done, on the **New Transcriptions** step, we can **Choose a file**. Upload the `audio.wav` file in the Abui untranscribed folder. Then decide whether you want the transcription in text format or an Elan file with the words aligned. When you click a format button, the transcribing starts.
+Now the training has been done, on the **New Transcriptions** step, we can **Choose a file**. Upload the `audio.wav` file in the Abui untranscribed folder and click Transcribe. 
 
-> We are working on being able to handle long audio better. For now, just use a single, short utterance. Stay tuned for updates on this feature.
-
-
-![New transcription](assets/2019-interspeech/130-transcribe.png)
+![New transcription](assets/2020-08-21/130-transcribe.png)
 
 
-If you selected Text format, after the transcription is done, the transcription will show on the page. For either format, the text or Elan file can be downloaded.
+Again, we see progress through the transcription stages, and more speech recognition jargon! 
 
-![Download](assets/2019-interspeech/140-text.png)
+After the transcription is done, the transcription will show on the page, and the transcription can be downloaded in text or Elan format.
+
+![Download](assets/2020-08-21/140-transcribed.png)
 
 
 Listen in Elan.
 > If you are using your own audio, rename the audio to `audio.wav`.
 
-![Elan](assets/2019-interspeech/150-elan.png)
+![Elan](assets/2020-08-21/150-elan.png)
 
 
 ---
