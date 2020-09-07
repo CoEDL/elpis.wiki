@@ -14,4 +14,5 @@ Elpis is a speech recognition toolkit.
 ## Developer documentation
 
 * [Setting up to develop Elpis](https://elpis.readthedocs.io/en/latest/wiki/elpis-dev-recipe.html)
-[here](https://elpis.readthedocs.io/en/latest/api.html)
+
+* [Code docs](https://elpis.readthedocs.io/en/latest/api.html)
